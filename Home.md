@@ -1,0 +1,1 @@
+Choose [Getting Started](Getting-Started) for installation. See the [source documentation](https://github.com/GimoXagros/NitroSwan/blob/9a7c3f84644c3c606b20039a2ac919c3a1388253/Docs/README.md) for contributor guidance.
